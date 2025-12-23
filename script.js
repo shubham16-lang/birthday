@@ -1,5 +1,5 @@
 // Set the birth date here
-const birthDate = new Date("2026-08-25T00:00:00"); 
+const birthDate = new Date("2025-12-23T23:20:00"); 
 
 function updateTimer() {
     const now = new Date();
